@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "newagent1-ogso",
+  "private_key_id": "8fd560028bebb050f54dfed6e717a03ce9f52da9",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDQYhj8zUQGcRga\nCGubPMBr7lIB1oJ+K5qhwRxKmLOPx0UjTfmgbKZibaNQiGZlDjoSmxq2YXDFr2xp\nsJwhZDpRXkMsRbFJ61oTb0dk8zUTbRXPjDb4bp9n+4S13ZLD81N1omd40Xz2Uuv+\n0Ya6w+Y9jgXirktIJ3CeSwBNyvPbPe0yfFidURyyFKWI3KiRBA50FrUkv25eVi1e\ndquub3B2tNnNpKW30nvJeEqrjeUmn92ucZCXcLw9PHYh3jaAExsls1hORaUjJgLk\n6FyW93+ExNvdT79nmGUDkloB5I+zO9VWyccvYsck7xpMWMN/SDm8EUsNI6xcsVSO\nbNPrzITXAgMBAAECggEABMQG6UUyhekxPBXZjCqBW2vkZpQG1lGIpE670b2YobRU\n0aAMvPgEfXd0xuM6YEZJMA1puNEVWK1l5Sw7reHSbvOhGqfvYY7nN6Q8YEPVq2o7\nwkw6d50OupHnMOzugy+98WXznYZA/Ysw8toiOC7scEJJbSvqSdipETMK6zyLLjDm\nT5NMf9zgBCaN4SnXSa+r0sE+KBuSNRHZU4zx0vQNUnzQGdEAq6yo4jM74J5GjT+X\nOHiIrOqHjKSZvMmQwUzV1nzf9BdDt7g2Ud3+LLScpGEPSOSNDhjqKRyEOrpaC47M\n3+D9m7Bg7ejoBaNH5JP5Rf7NWUn/gH7b+T71nImMVQKBgQDrs6M+E5ApLDeGFPwd\nDT34RaQDiOOco1NUzvScfSoCBWl8hIXfelylhZRlxfT0LBT7+164gO0VjLkQbn0R\nrBHCfHVgbO4ej567gbFbpCBWOzU+BNfREA1+LkD92/rRtWOjrAjwRvwPAPfMn7rA\nF36aqVXCMk2gRNECmgBVsOF0IwKBgQDiVC+29n0xZ6YQNt0xufss2n0grri5HH/j\nkNtLh9SvZYO92cUMx0vIK3Ig32wprhXcXaFhOFN2jTBovMALUQsky/akG+OOm0iI\nIq9ElGzAMLQjwrDuFsH/VqsOkDjN3OgXBShf6k+ORhjZRFIlBSUqtQH1hlEHteO2\ngl6gMPwNvQKBgDAWn3ibzy7HSbC+eU2IFRuhQbxC4oVjwS2tZ7TByJ9O8V2pQBL/\nSQWwQj2dbMOgdsuOVp34F+bsphlXIYdIfvsaH2yD7PUpQi5pYIEc9EgDnnI/1LRf\nvREAaNwiVIMSqfiLsesr4GNDREtoT1a/tGHjqI6Nas8HG0mXl/fjtavXAoGAUuSo\nkSdYFPc0UC3395V5VCU1vPmhOFMi1/MfDlvSXuccSDVxQUvhCpA2/ak20VEsOoik\naZoan4n4l/PBlqN5JGH7lIGOZ5WiDBJABSsjZYSxBYPyD1GQffd9MRlLZMKq0nuW\nHQMRXjd4NGMcfuiSg0DGVel61gsdOqQnCh7GwjUCgYEAnaIWQQBXzSUqdhbBqukI\nzLlt9yEn6bmb4udTfGM1P8Sg/gTmTFqWfB6YVUcNu1m8ZMxgTQgGt0Cmmmm5POOJ\ny+UioBjd7P/UMjpIeh65Q7MzfUyp9shMMMuGxZBXZX+2+Bi2QZsEdOGlvEPLd+L0\nhE7BZnBf1NDckE6wp+jM3Aw=\n-----END PRIVATE KEY-----\n",
+  "client_email": "dialogflow-nodejs@newagent1-ogso.iam.gserviceaccount.com",
+  "client_id": "114692718424751588308",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dialogflow-nodejs%40newagent1-ogso.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

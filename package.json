@@ -1,0 +1,21 @@
+{
+  "name": "ai-voice-chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google-cloud/dialogflow": "^7.1.0",
+    "apiai": "^4.0.3",
+    "dialogflow": "^1.2.0",
+    "express": "^5.1.0",
+    "socket.io": "^2.0.1",
+    "uuid": "^11.1.0"
+  }
+}
